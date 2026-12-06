@@ -124,7 +124,7 @@
     "@types/react-transition-group": "^4.4.5",
     "@types/smoothscroll-polyfill": "^0.3.1",
     "@types/ua-parser-js": "^0.7.36",
-    "csv-parse": "^5.4.0",
+    "csv-parse": "^7.0.2",
     "cypress": "^13.0.0",
     "cypress-wait-until": "^1.7.2",
     "eslint-plugin-cypress": "^2.12.1",
