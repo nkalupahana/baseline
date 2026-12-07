@@ -66,7 +66,7 @@
     "react-sheet-slide": "^1.4.0",
     "react-spotify-embed": "^2.0.4",
     "react-transition-group": "^4.4.5",
-    "swiper": "^8.2.2",
+    "swiper": "^12.1.2",
     "toastify-js": "github:nkalupahana/toastify-js#master",
     "typescript": "^4.6.4",
     "ua-parser-js": "^1.0.32",
